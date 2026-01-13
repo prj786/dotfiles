@@ -1,0 +1,130 @@
+[
+  // Double Shift - Search Everywhere (WebStorm signature)
+  {
+    "key": "shift shift",
+    "command": "workbench.action.quickOpen"
+  },
+  // Ctrl+Shift+F - Find in Files
+  {
+    "key": "ctrl+shift+f",
+    "command": "workbench.action.findInFiles"
+  },
+  // Alt+Enter - Quick Fix (like WebStorm)
+  {
+    "key": "alt+enter",
+    "command": "editor.action.quickFix",
+    "when": "editorHasCodeActionsProvider && textInputFocus"
+  },
+  // Ctrl+Alt+L - Reformat Code
+  {
+    "key": "ctrl+alt+l",
+    "command": "editor.action.formatDocument"
+  },
+  // Ctrl+Alt+O - Optimize Imports
+  {
+    "key": "ctrl+alt+o",
+    "command": "editor.action.organizeImports"
+  },
+  // Ctrl+D - Duplicate Line
+  {
+    "key": "ctrl+d",
+    "command": "editor.action.copyLinesDownAction"
+  },
+  // Ctrl+Y - Delete Line
+  {
+    "key": "ctrl+y",
+    "command": "editor.action.deleteLines"
+  },
+  // Ctrl+Shift+U - Toggle Case
+  {
+    "key": "ctrl+shift+u",
+    "command": "editor.action.transformToUppercase"
+  },
+  // Ctrl+W - Extend Selection
+  {
+    "key": "ctrl+w",
+    "command": "editor.action.smartSelect.expand"
+  },
+  // Ctrl+Shift+W - Shrink Selection
+  {
+    "key": "ctrl+shift+w",
+    "command": "editor.action.smartSelect.shrink"
+  },
+  // F2 - Rename
+  {
+    "key": "f2",
+    "command": "editor.action.rename"
+  },
+  // Ctrl+B - Go to Declaration
+  {
+    "key": "ctrl+b",
+    "command": "editor.action.revealDefinition"
+  },
+  // Ctrl+Alt+B - Go to Implementation
+  {
+    "key": "ctrl+alt+b",
+    "command": "editor.action.goToImplementation"
+  },
+  // Alt+F7 - Find Usages
+  {
+    "key": "alt+f7",
+    "command": "references-view.findReferences"
+  },
+  // Ctrl+Shift+Enter - Complete Statement
+  {
+    "key": "ctrl+shift+enter",
+  "command": "editor.action.insertLineAfter"
+  },
+  // Ctrl+/ - Comment Line
+  {
+    "key": "ctrl+/",
+    "command": "editor.action.commentLine"
+  },
+  // Ctrl+Shift+/ - Block Comment
+  {
+    "key": "ctrl+shift+/",
+    "command": "editor.action.blockComment"
+  },
+  // Ctrl+Shift+N - New File
+  {
+    "key": "ctrl+shift+n",
+    "command": "workbench.action.files.newUntitledFile"
+  },
+  // Alt+Insert - Generate (show context menu)
+  {
+    "key": "alt+insert",
+    "command": "editor.action.sourceAction"
+  },
+  // Ctrl+E - Recent Files
+  {
+    "key": "ctrl+e",
+    "command": "workbench.action.openRecent"
+  },
+  // Ctrl+Shift+E - Project View Focus
+  {
+    "key": "ctrl+shift+e",
+    "command": "workbench.files.action.focusFilesExplorer"
+  },
+  // Escape - Focus Editor from Explorer
+  {
+    "key": "escape",
+    "command": "workbench.action.focusActiveEditorGroup",
+    "when": "filesExplorerFocus"
+  },
+  {
+    "key": "ctrl+alt+s",
+    "command": "workbench.action.toggleSidebarVisibility"
+  },
+  {
+    "key": "ctrl+alt+a",
+    "command": "workbench.action.toggleActivityBarVisibility"
+  },
+  {
+    "key": "ctrl+alt+t",
+    "command": "workbench.action.toggleTabsVisibility"
+  },
+  {
+    "key": "ctrl+alt+b",
+    "command": "workbench.action.toggleStatusbarVisibility"
+  }
+]

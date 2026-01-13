@@ -1,0 +1,108 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 30,
+    "spacing": 10,
+
+    "modules-left": ["hyprland/workspaces", "hyprland/window"],
+    "modules-center": ["clock"],
+    "modules-right": ["tray", "hyprland/language", "custom/screenshot", "pulseaudio", "bluetooth", "network", "cpu", "memory", "custom/power"],
+
+    "hyprland/workspaces": {
+        "format": "{id}",
+        "on-click": "activate",
+        "persistent-workspaces": {
+            "1": [],
+            "2": [],
+            "3": [],
+            "4": [],
+            "5": []
+        },
+        "sort-by-number": true
+    },
+
+    "hyprland/window": {
+        "format": "{}",
+        "max-length": 50,
+        "separate-outputs": true
+    },
+
+    "clock": {
+        "format": "{:%d, %I:%M %p}",
+        "tooltip": false
+    },
+
+    "tray": {
+        "icon-size": 16,
+        "spacing": 8
+    },
+
+    "hyprland/language": {
+        "format": " ⌨ {} ",
+        "format-en": "EN",
+        "format-ge": "GE",
+        "on-click": "hyprctl switchxkblayout razer-razer-cynosa-lite-keyboard next"
+    },
+
+    "pulseaudio": {
+        "format": "{icon} {volume}%",
+        "format-muted": "󰖁 Muted",
+        "format-icons": {
+            "default": ["󰕿", "󰖀", "󰕾"]
+        },
+        "on-click": "kcmshell6 kcm_pulseaudio",
+        "tooltip": false
+    },
+
+    "bluetooth": {
+        "format": "󰂯 {status}",
+        "format-connected": "󰂯 {device_alias}",
+        "format-disabled": "󰂲",
+        "tooltip-format": "{controller_alias}\t{controller_address}",
+        "tooltip-format-connected": "{device_enumerate}",
+        "tooltip-format-enumerate-connected": "{device_alias}\t{device_address}",
+        "on-click": "blueman-manager"
+    },
+
+    "network": {
+        "format-wifi": "󰖩 {essid}",
+        "format-ethernet": "󰈀 {ifname}",
+        "format-disconnected": "󰖪 Disconnected",
+        "tooltip-format": "{ifname}: {ipaddr}/{cidr}",
+        "on-click": "~/.config/waybar/scripts/network-menu.sh",
+        "max-length": 30
+    },
+
+    "cpu": {
+        "interval": 2,
+        "format": " {usage}%",
+            "states": {
+            "critical": 80,
+            "warning": 50
+        }
+    },
+
+    "memory": {
+        "interval": 5,
+        "format": " {percentage}%",
+        "states": {
+            "critical": 80,
+            "warning": 50
+        },
+        "tooltip-format": "RAM: {used:0.1f}G / {total:0.1f}G\nSwap: {swapUsed:0.1f}G / {swapTotal:0.1f}G"
+    },
+
+    "custom/screenshot": {
+        "format": "  ",
+        "tooltip": true,
+        "tooltip-format": "Screenshot: Left=Area | Right=Save",
+        "on-click": "grimblast copy area",
+        "on-click-right": "grimblast save area ~/Pictures/Screenshots/$(date +'%Y%m%d_%H%M%S').png && notify-send 'Screenshot saved' 'Saved to ~/Pictures/Screenshots'"
+    },
+
+    "custom/power": {
+        "format": "⏻",
+        "tooltip": false,
+        "on-click": "~/.config/waybar/scripts/power-menu.sh"
+    }
+}

@@ -1,0 +1,7 @@
+[user]
+	name = scubba
+	email = g.macharashvili@remediumsystem.com
+[init]
+	defaultBranch = main
+[credential]
+	helper = store

@@ -1,0 +1,65 @@
+# Antigravity Extensions
+# Install these extensions using the command below each extension
+
+# Angular Language Service
+angular.ng-template
+
+# Atlassian (Jira/Bitbucket integration)
+atlassian.atlascode
+
+# Tailwind CSS IntelliSense
+bradlc.vscode-tailwindcss
+
+# NPM IntelliSense
+christian-kohler.npm-intellisense
+
+# Path IntelliSense
+christian-kohler.path-intellisense
+
+# GitLens
+eamodio.gitlens
+
+# HTML CSS Support
+ecmel.vscode-html-css
+
+# Prettier Code Formatter
+esbenp.prettier-vscode
+
+# Auto Close Tag
+formulahendry.auto-close-tag
+
+# Auto Rename Tag
+formulahendry.auto-rename-tag
+
+# IntelliJ IDEA Keybindings
+k--kato.intellij-idea-keybindings
+
+# Git Graph
+mhutchie.git-graph
+
+# Azure Resource Groups
+ms-azuretools.vscode-azureresourcegroups
+
+# Azure CLI Tools
+ms-vscode.azurecli
+
+# TypeScript Nightly
+ms-vscode.vscode-typescript-next
+
+# YAML Support
+redhat.vscode-yaml
+
+# Auto Import
+steoates.autoimport
+
+# Code Spell Checker
+streetsidesoftware.code-spell-checker
+
+# Vim
+vscodevim.vim
+
+# Pretty TypeScript Errors
+yoavbls.pretty-ts-errors
+
+# One Dark Pro Theme
+zhuangtongfa.material-theme

@@ -1,0 +1,24 @@
+# Backup directories
+.dotfiles_backup_*/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Personal notes (if any)
+NOTES.md
+TODO.md
