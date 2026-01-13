@@ -23,6 +23,7 @@ log_success() {
 # Create config directory
 mkdir -p "$CONFIG_DIR"
 mkdir -p "$CONFIG_DIR/scripts"
+mkdir -p "$CONFIG_DIR/assets"
 
 # Create symlinks for Hyprland configs
 ln -sf "$DOTFILES_DIR/hypr/hyprland.conf" "$CONFIG_DIR/hyprland.conf"
@@ -43,6 +44,12 @@ for script in "$DOTFILES_DIR/hypr/scripts"/*; do
         log_success "Linked script: $script_name"
     fi
 done
+
+# Link assets folder (wallpapers, etc.)
+if [ -d "$DOTFILES_DIR/assets" ]; then
+    ln -sf "$DOTFILES_DIR/assets" "$CONFIG_DIR/assets"
+    log_success "Linked assets folder (wallpapers, icons, etc.)"
+fi
 
 log_info "Hyprland configuration installed successfully!"
 log_info "Run 'hyprctl reload' to apply changes"

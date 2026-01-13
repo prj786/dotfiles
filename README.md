@@ -73,6 +73,10 @@ dotfiles/
 │   ├── settings.json        # Editor settings
 │   └── keybindings.json     # Keyboard shortcuts
 │
+├── assets/                  # Media assets (wallpapers, icons, etc.)
+│   └── wallpapers/          # Wallpaper images
+│       └── wallpaper.gif    # Default wallpaper
+│
 ├── shell/                   # Shell configuration
 │   ├── .bashrc              # Bash configuration
 │   └── .profile             # Profile settings
@@ -233,6 +237,28 @@ Edit `shell/.bashrc` and reload:
 ```bash
 source ~/.bashrc
 ```
+
+### Changing Wallpaper
+
+To use a custom wallpaper:
+
+1. Copy your image to `assets/wallpapers/`:
+```bash
+cp /path/to/your/image.png ~/dotfiles/assets/wallpapers/wallpaper.png
+```
+
+2. Update `hypr/hyprpaper.conf` to reference your new wallpaper:
+```bash
+preload = ~/.config/hypr/assets/wallpapers/wallpaper.png
+wallpaper = ,~/.config/hypr/assets/wallpapers/wallpaper.png
+```
+
+3. Reload hyprpaper:
+```bash
+killall hyprpaper && hyprpaper &
+```
+
+**Note**: You can add multiple wallpapers to the `assets/wallpapers/` directory and reference them in your config.
 
 ## 📝 Notes
 
