@@ -1,34 +1,5 @@
 # Quick Start Guide
 
-## First Time Setup (This PC)
-
-Your dotfiles are already set up! Now let's prepare them for Git:
-
-### 1. Review the Configuration
-
-```bash
-cd ~/dotfiles
-ls -la
-```
-
-### 2. Initialize Git (if not already done)
-
-```bash
-cd ~/dotfiles
-git add .
-git commit -m "Initial commit: Add personal dotfiles"
-```
-
-### 3. Push to GitHub
-
-Create a new repository on GitHub, then:
-
-```bash
-git remote add origin https://github.com/YOUR_USERNAME/dotfiles.git
-git branch -M main
-git push -u origin main
-```
-
 ## Setting Up on a New Machine
 
 ### 1. Install Dependencies
@@ -51,7 +22,7 @@ sudo apt install -y hyprland waybar grim slurp rofi network-manager git
 ### 2. Clone Your Dotfiles
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/dotfiles.git ~/dotfiles
+git clone https://github.com/prj786/dotfiles.git ~/dotfiles
 cd ~/dotfiles
 ```
 

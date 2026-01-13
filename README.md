@@ -16,7 +16,7 @@ Personal configuration files for Hyprland, Waybar, Antigravity (VS Code), and sh
 
 1. Clone this repository:
 ```bash
-git clone <your-repo-url> ~/dotfiles
+git clone https://github.com/prj786/dotfiles.git ~/dotfiles
 cd ~/dotfiles
 ```
 
